@@ -1,0 +1,22 @@
+# This repository publishes only the runnable package and its focused tests.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/pyproject.toml
+!/src/
+!/src/**
+!/tests/
+!/tests/**
+
+# Never publish generated or local-sensitive files inside allowed directories.
+**/.env
+**/.env.*
+**/__pycache__/
+**/*.py[cod]
+**/*.egg-info/
+**/.pytest_cache/
+**/.osint-data/
+**/*.sqlite*
+**/build/
+**/dist/
